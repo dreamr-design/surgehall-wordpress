@@ -8,7 +8,7 @@
 <!-- wp:html -->
 <section class="hero dark">
       <figure class="hero__photo">
-        <img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/hero-ropes.jpg' ) ); ?>" alt="An athlete whipping heavy battle ropes on a concrete rooftop, shot in black and white">
+        <img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/hero-ropes.jpg' ) ); ?>" alt="An athlete whipping heavy battle ropes in a concrete parking deck, shot in black and white">
       </figure>
       <span class="reg reg--tr" aria-hidden="true">+</span>
       <span class="reg reg--bl" aria-hidden="true">+</span>
@@ -27,16 +27,16 @@
           <aside class="next" aria-label="Next class">
             <div class="ring"><span>45<small>MIN</small></span></div>
             <div>
-              <p class="kicker">Next up, today 5:30 PM</p>
+              <p class="kicker">Next up, Friday 5:30 PM</p>
               <h2>Ignite 45</h2>
               <p>With Coach Dani Reyes. Treadmill and floor intervals that live in zones 4 and 5.</p>
-              <div class="meta"><span class="meter" data-peak="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>3 of 24 spots left</span></div>
+              <div class="meta"><span class="meter" data-peak="5" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>4 of 24 spots left</span></div>
               <a class="btn btn--sm" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Grab a spot</a>
             </div>
           </aside>
         </div>
         <div class="hero-stats">
-          <div><strong>24</strong><span>Classes every day</span></div>
+          <div><strong>28</strong><span>Classes every week</span></div>
           <div><strong>1,300+</strong><span>Members on the floor</span></div>
           <div><strong>4.9</strong><span>Average class rating</span></div>
         </div>

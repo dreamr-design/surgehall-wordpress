@@ -183,6 +183,8 @@ p { margin: 0 0 var(--space-3); }
 .class-card:nth-child(-n + 2) { grid-column: span 3; }
 .class-card__media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; margin: 0; background: var(--asphalt-3); }
 .class-card__media img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1) contrast(1.2) brightness(1.25); transition: transform 0.5s ease; }
+/* A tall photo: its top holds the rig and the pull-up */
+.class-card.z5 .class-card__media img { object-position: 50% 0; }
 .class-card__media::after { content: ""; position: absolute; inset: 0; background: var(--c); mix-blend-mode: multiply; transition: opacity 0.4s ease; }
 .class-card:hover .class-card__media img { transform: scale(1.05); }
 .class-card:hover .class-card__media::after { opacity: 0.55; }
@@ -201,7 +203,8 @@ p { margin: 0 0 var(--space-3); }
 
 /* Schedule board */
 .board { background: var(--asphalt); color: var(--white); padding: var(--space-4); --focus: var(--z3); }
-.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--line-dark) transparent; padding-bottom: var(--space-3); border-bottom: 1px solid var(--line-dark); }
+.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--line-dark) transparent; padding: 6px 0 var(--space-3); border-bottom: 1px solid var(--line-dark); }
+.tabs[hidden] { display: none; }
 .tab { flex: 1 0 auto; min-width: 4.2rem; padding: 0.7rem 0.9rem; background: var(--asphalt-2); color: var(--steel); border: 0; font-family: var(--font-mono); font-weight: 700; font-size: var(--step--1); letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; }
 .tab:hover { color: var(--white); }
 .tab[aria-selected="true"] { background: var(--heat); color: var(--ink); }
@@ -306,7 +309,7 @@ thead th { font-family: var(--font-display); font-weight: 900; font-size: 1.3rem
 thead .col-hot { background: var(--heat); }
 .tick, .dash { display: inline-block; width: 1rem; height: 1rem; position: relative; }
 .tick::before { content: ""; position: absolute; left: 0.1rem; top: 0.15rem; width: 0.8rem; height: 0.45rem; border-left: 3px solid var(--heat-text); border-bottom: 3px solid var(--heat-text); transform: rotate(-45deg); }
-.dash::before { content: ""; position: absolute; left: 0.2rem; right: 0.2rem; top: 50%; height: 2px; background: var(--line); }
+.dash::before { content: ""; position: absolute; left: 0.2rem; right: 0.2rem; top: 50%; height: 2px; background: var(--ink-2); }
 .faq { max-width: 52rem; }
 .faq details { border-top: 2px solid var(--ink); }
 .faq details:last-child { border-bottom: 2px solid var(--ink); }
@@ -442,7 +445,7 @@ thead .col-hot { background: var(--heat); }
   /* Last on screen, closer to the button beside it than the header's gap */
   .nav-toggle { display: inline-block; order: 1; margin-left: calc(var(--space-2) - var(--space-4)); }
   .header-actions { margin-left: auto; }
-  .site-nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--asphalt); border-bottom: 1px solid var(--line-dark); display: none; }
+  .site-nav { position: absolute; top: 100%; left: 0; right: 0; background: var(--asphalt); border-bottom: 1px solid var(--line-dark); display: none; max-height: calc(100dvh - 73px); overflow-y: auto; }
   .is-open .site-nav { display: block; }
   .site-nav ul { flex-direction: column; gap: 0; padding: var(--space-2) 1rem var(--space-4); }
   .site-nav a { padding: 0.9rem 0; border-bottom: 1px solid var(--line-dark); }

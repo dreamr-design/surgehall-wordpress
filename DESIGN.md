@@ -31,7 +31,7 @@ This file is for whoever extends the site next, a person or an AI assistant. Rea
 | `--heat-text` | `#c4161c` | Heat for text on light grounds (AA safe) |
 | `--z1` / `--z2` / `--z3` / `--z4` | `#7cc4ff` / `#39d6b0` / `#ffc233` / `#ff8a1f` | The heart-rate zone spectrum, with `--z5` as heat |
 
-Every text pair clears 4.5:1. Heat never carries white text; it always carries ink (5.5:1).
+Every text pair clears 4.5:1, but for the one huge red line over the hero photo, which clears 3:1. Heat never carries white text; it always carries ink (5.4:1).
 
 Accent (primary buttons, the chat button): `#ff3b30`.
 

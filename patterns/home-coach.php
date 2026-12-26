@@ -13,7 +13,7 @@
           <h2 id="coach-title">Coaching that reads the data.</h2>
           <p class="lead">Athlete members get a coach who reviews your heart-rate history, sets your zones from a real test, and writes the next twelve weeks around it.</p>
           <ul class="ticks">
-            <li>A 30-minute assessment and body composition scan to start</li>
+            <li>An assessment and a body composition scan to start</li>
             <li>Zones set from your own threshold test, not an age formula</li>
             <li>Two 1:1 sessions a month, plus weekly check-ins</li>
             <li>A fresh program every twelve weeks</li>
@@ -21,7 +21,7 @@
           <a class="btn btn--ink" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See the Athlete plan <span class="arr" aria-hidden="true">&rarr;</span></a>
         </div>
         <figure class="chart">
-          <figcaption><span>Ignite 45, member 0412</span><span>Avg 158 bpm, 11 min in Z5</span></figcaption>
+          <figcaption><span>Ignite 45, member 0412</span><span>Avg 158 bpm, 6 min in Z5</span></figcaption>
           <svg viewBox="0 0 560 260" role="img" aria-labelledby="chart-t chart-d">
             <title id="chart-t">Heart rate across one Ignite class</title>
             <desc id="chart-d">The line warms up through zones 1 and 2, then spikes into zone 5 six times during intervals before cooling back down to zone 1 by minute 45.</desc>

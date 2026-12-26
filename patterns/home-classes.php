@@ -31,7 +31,7 @@
             </div>
           </article>
           <article class="class-card z4">
-            <figure class="class-card__media"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/class-ride.jpg' ) ); ?>" alt="Rows of indoor cycling bikes lined up across a bright studio floor" loading="lazy"></figure>
+            <figure class="class-card__media"><img src="<?php echo esc_url( get_theme_file_uri( 'assets/img/class-ride.jpg' ) ); ?>" alt="Exercise bikes, benches and dumbbell racks across a bright studio floor" loading="lazy"></figure>
             <div class="class-card__body">
               <h3>Ride</h3>
               <div class="meta"><span>45 min</span><span>Cycle</span><span class="meter" data-peak="4" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="sr-only">Peaks in zone 4 of 5</span></div>

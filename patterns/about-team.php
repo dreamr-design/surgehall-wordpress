@@ -11,7 +11,7 @@
         <div class="section-head">
           <p class="kicker">The coaches</p>
           <h2 id="team-title">Six leads. <span class="slant">Zero whistles.</span></h2>
-          <p class="lead muted">Every lead coach programs their own format, teaches at least ten classes a week, and reads your zone report before you walk in.</p>
+          <p class="lead muted">Every lead coach programs their own format, teaches at least four classes a week, and reads your zone report before you walk in.</p>
         </div>
         <ul class="team">
           <li class="coach z5"><div class="avatar" aria-hidden="true"><span>DR</span></div><h3>Dani Reyes</h3><div class="meta"><span>Co-founder, Ignite</span><span>Loves Z5</span></div><p>Former collegiate 400m runner who treats every interval like the last hundred meters. Wrote the first Ignite program on a diner napkin.</p></li>

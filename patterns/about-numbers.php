@@ -15,7 +15,7 @@
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>11</strong><span>Full-time coaches</span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>2.1M</strong><span>Minutes in zone 5 last year</span></li>
+<li><strong>1.2M</strong><span>Minutes trained last year</span></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --></div>
 <!-- /wp:group --></section>
