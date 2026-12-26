@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title><![CDATA[Surgehall Athletic Club]]></title>
+  <link>https://example.org</link>
+  <description><![CDATA[A high-energy fitness studio: classes, coaching, memberships]]></description>
+  <language>en-US</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://example.org</wp:base_site_url>
+  <wp:base_blog_url>https://example.org</wp:base_blog_url>
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login><![CDATA[admin]]></wp:author_login>
+    <wp:author_display_name><![CDATA[Surgehall Athletic Club]]></wp:author_display_name>
+  </wp:author>
+  <item>
+    <title><![CDATA[Surgehall Athletic Club: heart-rate coded training in Denver]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>1</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-27 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-27 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[home]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Memberships and class packs: Surgehall Athletic Club]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>2</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-27 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-27 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[pricing]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[About Surgehall: the story, the coaches, the rules of the floor]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>3</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-27 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-27 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[about]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Book a free class or ask a coach: Surgehall Athletic Club]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>4</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-27 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-27 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[contact]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[The Zone Report: training notes from Surgehall Athletic Club]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>5</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-27 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-27 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[blog]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+  <item>
+    <title><![CDATA[Why your zones come from a test, not a formula]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Every week someone walks into Surgehall, straps on a monitor, and asks why the screen says they are in zone 3 when their watch says zone 5. The answer is almost always the same: the watch is using a formula, and the formula has never met them.</p>
+<p>The classic version is 220 minus your age. It was never meant to be a personal number. It is an average drawn from a crowd, and the spread around it is wide: two 40-year-olds can have maximum heart rates twenty beats apart and both be perfectly healthy. Build your zones on the wrong top number and every zone above it is wrong too.</p>
+
+<h2>What the formula gets wrong</h2>
+<p>A zone is only useful if it means the same effort for you on every visit. When the top of the scale is a guess, a trained runner spends Ignite stuck in zone 3 wondering why it feels easy, and a new member hits zone 5 on the warm-up and thinks they are failing. Neither is true. The scale is simply pointed at someone else.</p>
+<blockquote>
+  <p>We stopped coaching to the formula in 2022. Within a month, half the room said the same thing: class finally felt like it was built for me.</p>
+</blockquote>
+<p>So every Athlete member, and anyone else who asks, starts with a threshold test. It gives us a number that belongs to you: the heart rate you can hold, hard but steady, for a sustained effort.</p>
+
+<h2>How the test works</h2>
+<p>You ride a bike or a rower upstairs, with me beside you and a laptop on the next machine. The whole thing takes about 35 minutes.</p>
+<ol>
+  <li>Ten minutes easy, mostly in zones 1 and 2, with three short pickups to wake the legs.</li>
+  <li>Twenty minutes at your best steady effort: the pace you would choose if the finish line were exactly twenty minutes away. Not a sprint, not a cruise.</li>
+  <li>Five minutes of cool-down while I read the file.</li>
+</ol>
+<p>Your average heart rate over the last ten minutes of that effort is close to your threshold. We set zone 4 around it, and the other four zones fall into place above and below. Your strap carries the new numbers into every class from then on.</p>
+
+<h2>What you will notice in class</h2>
+<ul>
+  <li>Zone 2 feels easier than you expected, and it should.</li>
+  <li>Zone 4 is uncomfortable but holdable for a full Ride climb.</li>
+  <li>Zone 5 arrives later and leaves sooner, so it means something when it shows.</li>
+</ul>
+
+<h2>When to test again</h2>
+<p>Fitness moves your threshold, so the number moves too. Athlete members retest every twelve weeks, at the start of each new program. If the screen starts calling zone 3 on efforts that used to feel like zone 4, that is good news, and it is time to book the bike again.</p>
+<p>Want your own numbers? The test is part of the <a href="{theme:url:/pricing/}">Athlete plan</a>, and any member can book one on its own. Ask at the front desk, or <a href="{theme:url:/contact/}">send us a note</a> and I will find you a slot. Bring water, and do not eat a burrito first. Trust me on that one.</p>
+<p><em>Kofi Mensah, Athlete coaching</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[220 minus your age is wrong for most of the room. Here is how a 20-minute threshold test sets zones that fit your own heart, and what the test feels like.]]></excerpt:encoded>
+    <wp:post_id>6</wp:post_id>
+    <wp:post_date><![CDATA[2026-10-27 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-10-27 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[zones-from-a-test]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/zones-from-a-test.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A heart rate line rising through colored zones and holding steady at a dashed threshold line]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Inside Big Room Ignite, Saturday at 8 AM]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Most Ignite classes cap at 24. On Saturday at 8 AM we open the folding wall between the treadmill floor and the Iron racks, double the room, and run one class for 48. Kofi takes the treadmills, I take the floor, and for 45 minutes the zone screen is mostly orange and red. It has had a waitlist every week since we started it in 2023. Here is how the hour goes.</p>
+
+<h2>7:40: the doors</h2>
+<p>People arrive early because the good treadmills go first. Strap on, name on the screen, a quick warm-up row. By 7:55 the screen shows 48 tiles, nearly all of them blue. Kofi and I split the room into two waves of 24. Wave A starts on the treadmills, wave B on the floor, and every block they swap.</p>
+
+<h2>8:00 to 8:12: the build</h2>
+<p>Three rounds, four minutes each. Treadmill side climbs the incline every minute; floor side runs sled pushes, kettlebell swings and burpees, 40 seconds on and 20 off. The goal is zone 3 by the end of round one and zone 4 by the end of round three. If your tile is still green at 8:12, one of us will come and find you, kindly.</p>
+
+<h2>8:12 to 8:36: the blocks</h2>
+<p>This is the part people talk about. Four blocks of six minutes, waves swapping on the horn. Each block ends with a 60-second all-out effort, and for that minute the whole screen goes red. Forty-eight people in zone 5 at once is a sound you feel in your teeth.</p>
+<blockquote>
+  <p>The screen is the coach nobody can argue with. When it says red, you are done. When it says orange, you have one more.</p>
+</blockquote>
+
+<h2>8:36 to 8:45: the climb down</h2>
+<p>Everyone walks it out, then lies on the floor while the screen fades back to blue. Kofi reads out the room's minutes in zone 5. Our record is 412, set last March. Then the zone reports land in everybody's inbox, and half the room goes next door for breakfast burritos.</p>
+
+<h2>Getting in</h2>
+<p>Big Room Ignite usually fills within a day of opening for booking. A few things help:</p>
+<ul>
+  <li>Unlimited and Athlete members book fourteen days out, Starter 8 ten days and a class pack seven, so the longer plans see it first.</li>
+  <li>The waitlist moves. About six spots open up every Friday night.</li>
+  <li>New to Ignite? Try a weekday class first. Big Room is the same workout, only louder.</li>
+</ul>
+<p>Your first class is free. <a href="{theme:url:/contact/}">Claim it here</a>, and if you want Saturdays every week, the <a href="{theme:url:/pricing/}">memberships page</a> has the plans that book furthest ahead.</p>
+<p><em>Dani Reyes, co-founder and Ignite lead</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Two coaches, forty-eight athletes and the loudest hour of the week. What happens in the room, minute by minute.]]></excerpt:encoded>
+    <wp:post_id>7</wp:post_id>
+    <wp:post_date><![CDATA[2026-09-01 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-09-01 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[big-room-ignite]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/big-room-ignite.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A screen of 48 heart rate tiles, nearly all red and orange, beside a running stopwatch]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Building a Ride playlist around the climbs]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>People think I pick songs I like and then make up a ride to fit them. It is the other way round. Every Ride starts as a profile on graph paper: 45 minutes across the bottom, zones 1 to 5 up the side, and a line that rises and falls like a stage of the Tour. Only when the line is right do I go looking for music.</p>
+
+<h2>The shape comes first</h2>
+<p>A Ride has three climbs. The first is a long zone 3 drag to find your legs, the second a stepped climb that touches zone 4 four times, and the third the one everybody remembers: six minutes that start in zone 4 and finish in 5. Between them sit flats in zone 2, where you sit up, drink and breathe. The whole class spends about 40 percent of its time in zone 4, which is what Ride is for.</p>
+
+<h2>Tempo first, chorus second</h2>
+<p>Once the profile is drawn, each segment gets a tempo. I ride to the beat, so the beat sets the cadence:</p>
+<ul>
+  <li>Flats in zone 2: 90 to 100 beats per minute, pedaling one stroke to a beat.</li>
+  <li>Seated climbs in zone 3 and 4: 60 to 75, heavy and slow, one stroke to a beat.</li>
+  <li>Standing attacks in zone 5: 120 to 130, two strokes to every beat, as fast as the legs allow.</li>
+</ul>
+<p>Then I listen for the chorus. A song whose chorus lands right where the climb gets steep does half my coaching for me. I time the drop to the minute and move the resistance call to meet it. When forty people stand up on the same beat, I barely need the microphone.</p>
+<blockquote>
+  <p>If the room stands up before I say a word, the song is doing its job.</p>
+</blockquote>
+
+<h2>Never the same track twice in a month</h2>
+<p>I keep a spreadsheet of every song I have played since the nine-bike days in 2017: 2,140 tracks so far. A track sits out for 30 days after I use it. Partly that is for the regulars, who ride with me three or four times a week and would notice. Mostly it is for me. If I know a song too well, I stop listening to the room and start riding to the memory of the song.</p>
+<p>Requests go on the whiteboard by the bikes. I play about one a week, if the tempo fits a climb. Ask for something at 128 beats per minute and your odds go way up.</p>
+<p>Ride runs six days a week, from the 6 AM Wednesday climb to the 4 PM Sunday spin. Your first class is free, so <a href="{theme:url:/contact/}">grab a bike</a> and bring a towel.</p>
+<p><em>Priya Nandakumar, Ride lead</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Tempo first, chorus second. How the Ride lead matches every song to a zone, and why she never plays the same track twice in a month.]]></excerpt:encoded>
+    <wp:post_id>8</wp:post_id>
+    <wp:post_date><![CDATA[2026-07-14 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-07-14 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[ride-playlist]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/ride-playlist.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A ride profile with three climbs, the last one tallest, above music bars colored by heart rate zone]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[The rushed catch, and the slow slide that fixes it]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>There are twenty rowers on the second floor, and from the coach's spot by the window I can see every seat at once. The most common fault I see is not a weak pull. It is a fast slide. A rower drives hard with the legs, then shoots straight back up to the front of the machine, arrives in a heap, and grabs the next stroke with a rounded back. We call that a rushed catch, and it costs more than people think.</p>
+
+<h2>What the rush costs</h2>
+<p>A rowing machine measures the power you put into the flywheel, not how busy you look. When you race up the slide, three things happen:</p>
+<ul>
+  <li>Your body mass slams forward against the stroke you just took, so the flywheel slows before you catch it.</li>
+  <li>You arrive with the shins past vertical and the shoulders hunched, the weakest place to start a drive.</li>
+  <li>Your heart rate climbs into zone 5 while your split gets worse, which is the most expensive way to be tired.</li>
+</ul>
+
+<h2>One, two, three</h2>
+<p>The fix is rhythm. The drive should be quick and the recovery slow, about one count out and two counts back. In class I say it out loud: push on one, slide on two, three. Arms away first, then the body swings forward from the hips, then the knees come up. By the time you reach the front, you are set, and the next drive has a clean place to start.</p>
+<blockquote>
+  <p>Hurry on the drive, never on the slide. The machine pays you for the push, not the trip back.</p>
+</blockquote>
+
+<h2>Why Row counts strokes</h2>
+<p>This is why our Row classes call stroke rates, not meters. A typical block is four minutes at 22 strokes a minute, then two at 26, then one at 30. Holding a low rate at a strong split forces the slow slide; there is simply no other way to do it. Rush the recovery at rate 22 and you sit at the front waiting, which you will notice.</p>
+<p>The numbers back it up. In April we filmed fourteen Row regulars, then spent three classes on rhythm alone. Their average 500 meter split dropped from 2:04 to 1:58 at the same heart rate. Two of them broke 1:52 for the first time, the number painted on the wall by the door.</p>
+
+<h2>Try it on your next row</h2>
+<p>Next time you are on a machine, set the monitor to show stroke rate and hold 20 for five minutes. Count one on the drive, two and three on the way back. It will feel too slow. Look at your split anyway.</p>
+<p>Row is thirty minutes long, the shortest class on the schedule, and kind to every joint you have. <a href="{theme:url:/contact/}">Book a seat upstairs</a>, and I will watch your slide for you.</p>
+<p><em>Theo Lindqvist, Row lead</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Most new rowers race back up the slide and pay for it at the catch. Why Row counts strokes instead of meters, and the one-two-three that takes seconds off your split.]]></excerpt:encoded>
+    <wp:post_id>9</wp:post_id>
+    <wp:post_date><![CDATA[2026-06-02 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-06-02 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[rushed-catch]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/rushed-catch.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A rowing machine with arrows along its slide, below a stroke curve with each catch marked in red]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Three weeks at a time: how an Iron block works]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>If you have taken Iron more than twice, you have seen the whiteboard by the platforms: three columns, a week in each, and a number that climbs from left to right and then drops. That board is the whole program. Everything we lift on the strength floor runs in three-week blocks, and I have coached it that way since the garage in Globeville.</p>
+
+<h2>Week one: build</h2>
+<p>The first week sets the working weights. You squat, press and pull at about 70 percent of your best single, for four sets of eight. It should feel like work you could repeat tomorrow. Iron peaks in zone 3, and week one rarely gets past the bottom of it. Log every set. The number you write down in week one is the number we build from.</p>
+
+<h2>Week two: push</h2>
+<p>Week two adds weight and takes away reps: five sets of five, around 80 percent. This is where the room gets quiet between sets and loud during them. If the log says you moved the bar cleanly in week one, you add 5 pounds on upper body lifts and 10 on lower. If it says you ground out the last rep, you stay where you are.</p>
+<blockquote>
+  <p>The plan is a guess made on Monday. The bar tells you the truth on Thursday. Listen to the bar.</p>
+</blockquote>
+
+<h2>Week three: deload</h2>
+<p>Then we back off. Three sets of five at 60 percent, slow on the way down, perfect on the way up. New members hate this week. They feel strong and want to keep climbing. But strength is built in the rest between the hard weeks, not during them, and lifters who skip the deload are the ones I see in week eight with a sore back and a stalled squat.</p>
+
+<h2>When the bar moves slower than the plan</h2>
+<p>It will. A bad night of sleep, a long week at work, a cold. Here is what we do:</p>
+<ul>
+  <li>Miss one set: finish the session, keep the weight next time.</li>
+  <li>Miss two sessions in a row: repeat the week instead of moving on.</li>
+  <li>Miss a whole block: start the next one 10 percent lighter and earn it back.</li>
+</ul>
+<p>None of that is failure. The log is there so we can see the pattern, not so we can judge the day. Over a year, a member who runs seventeen blocks and repeats five of them still ends up far stronger than one who chases a new number every Monday.</p>
+<p>And when it does pay off, ring the bell. That is what it is for. Iron runs six times a week, and the first class is free: <a href="{theme:url:/contact/}">book one here</a>.</p>
+<p><em>Marcus Obi, co-founder and Iron lead</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Build, push, deload. Why every Iron program runs in three-week blocks, and what to do when the bar moves slower than the plan.]]></excerpt:encoded>
+    <wp:post_id>10</wp:post_id>
+    <wp:post_date><![CDATA[2026-04-21 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-04-21 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[iron-blocks]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/iron-blocks.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A loaded barbell above three sets of bars, each set rising for two weeks and dropping in the third]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Flow counts: what forty minutes of mobility buys you]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>Flow is the only class on the Surgehall schedule that peaks in zone 2. On the big screen it looks like nothing is happening: a row of blue and green tiles, forty minutes long. Every few weeks someone asks me if it really counts as training. It does. Here is what you get for it.</p>
+
+<h2>What happens in the forty minutes</h2>
+<p>Every Flow follows the same frame, so your body learns it and your head can switch off:</p>
+<ol>
+  <li>Eight minutes of breathing on your back, long exhales, until the screen settles into zone 1.</li>
+  <li>Fifteen minutes of hips and spine: the 90/90 switch, the couch stretch, cat and cow, slow thoracic rotations.</li>
+  <li>Ten minutes of core that never leaves the floor: dead bugs, side planks, bird dogs held for five breaths.</li>
+  <li>Seven minutes of long holds, lights down, before you get up and go home.</li>
+</ol>
+
+<h2>Hips that open</h2>
+<p>Most of us sit for eight hours, ride a bike or a rower for one, and then wonder why the squat stops above parallel. The fix is rarely more squatting. It is time spent in the positions you cannot reach yet, at a heart rate low enough that your nervous system stops guarding them. That is zone 1 and 2, and that is Flow.</p>
+
+<h2>A back that stops complaining</h2>
+<p>I spent six years as a physical therapy assistant before I coached here, and the pattern was the same in almost every lower back I saw: stiff hips, a lazy core, and a spine doing the work of both. Flow trains those three things together, on purpose, every week.</p>
+<blockquote>
+  <p>An easy day is not a day off. It is the day that makes the hard days possible.</p>
+</blockquote>
+
+<h2>A better squat on Thursday</h2>
+<p>Last autumn Marcus and I tracked twenty-two Iron regulars for one block. Half added a Wednesday Flow, half did not. After three weeks the Flow group had gained, on average, two inches of depth in their squat, measured against a box. The other group gained a quarter inch. Small numbers, but the lifters noticed, and nine of the eleven kept coming.</p>
+
+<h2>How to fit it in</h2>
+<p>Most members land on three hard sessions and one Flow a week, and that is what I recommend. Put it the night after your hardest class, or on Saturday morning before brunch. Flow runs five times a week, and the 7 PM Monday class is the quietest hour in the building.</p>
+<p>New to Surgehall? Your first class is free, whichever format you pick. <a href="{theme:url:/contact/}">Book a Flow</a> and bring socks. The floor is cold in March.</p>
+<p><em>Jess Albright, Flow lead</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Hips that open, a back that stops complaining, and a better squat on Thursday. The case for one easy class a week.]]></excerpt:encoded>
+    <wp:post_id>11</wp:post_id>
+    <wp:post_date><![CDATA[2026-03-10 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-03-10 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[flow-counts]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/flow-counts.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A slow wave crossing blue and green rings above a half-rolled exercise mat, two of five zones lit]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Your first month on the floor: a field guide]]></title>
+    <dc:creator><![CDATA[admin]]></dc:creator>
+    <content:encoded><![CDATA[<p>January is our busiest month for new faces. Last year 214 people took their first Surgehall class between New Year's Day and the end of the month. By April, about 60 percent of them were still training with us. We went back through the zone reports to see what the ones who stayed had in common, and the answer was not fitness. It was a handful of habits anyone can copy.</p>
+
+<h2>Week one: two classes, two formats</h2>
+<p>Book two classes, not five. Pick one that peaks high, like Ignite or Ride, and one that peaks low, like Flow or Row at an easy pace. You are not there to win either one. You are there to learn what each zone feels like from the inside, so the colors on the screen start to mean something.</p>
+<p>Arrive ten minutes early to your first class. The coach will fit your strap, put your name on the screen, and show you where the water is. That is all the onboarding there is, and it is enough.</p>
+
+<h2>Weeks two and three: find your three</h2>
+<p>Most members who last settle into three classes a week by the end of week three. The mix matters less than the rhythm:</p>
+<ul>
+  <li>One hard day: Ignite, Ride or a Row interval class.</li>
+  <li>One strength day: Iron, where every set is logged and the weight goes up when you do.</li>
+  <li>One easy day: Flow, which counts as training, not a day off.</li>
+</ul>
+<p>Keep the same days and times each week. A coach who sees you at 6 AM every Tuesday learns your name by week two, and a regular in the next bike notices when you skip.</p>
+<blockquote>
+  <p>The members who stay are not the fittest ones. They are the ones who booked next week before they left the building.</p>
+</blockquote>
+
+<h2>Week four: read your report</h2>
+<p>After every class you get a zone report: minutes in each zone, your peak, your average. By week four you have a dozen of them. Put two side by side, the same format a few weeks apart. Most new members see the same workout land a zone lower, or the same zone hold longer. That is the moment training stops feeling like punishment and starts feeling like progress.</p>
+
+<h2>The one habit</h2>
+<p>Here it is: book your next class before you leave. The 214 January starters who did it in their first month were nearly twice as likely to still be training in April. Do it on the screen by the door, on your phone in the locker room, or just tell whoever is at the desk.</p>
+<p>If you have not taken your first class yet, it is free. <a href="{theme:url:/contact/}">Pick a time</a>, borrow a strap, and when you are ready for more, start with the <a href="{theme:url:/pricing/}">Starter 8</a>. Eight classes a month is exactly the rhythm above, with a little room to spare.</p>
+<p><em>Theo Lindqvist, Row lead and new member coach</em></p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[How many classes to book, which formats to mix, and the one habit that keeps new members coming back past week four.]]></excerpt:encoded>
+    <wp:post_id>12</wp:post_id>
+    <wp:post_date><![CDATA[2026-01-20 09:00:00]]></wp:post_date>
+    <wp:post_date_gmt><![CDATA[2026-01-20 09:00:00]]></wp:post_date_gmt>
+    <wp:comment_status><![CDATA[closed]]></wp:comment_status>
+    <wp:ping_status><![CDATA[closed]]></wp:ping_status>
+    <wp:post_name><![CDATA[first-month]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover]]></wp:meta_key>
+      <wp:meta_value><![CDATA[img/blog/first-month.svg]]></wp:meta_value>
+    </wp:postmeta>
+    <wp:postmeta>
+      <wp:meta_key><![CDATA[theme_cover_alt]]></wp:meta_key>
+      <wp:meta_value><![CDATA[A four-week class calendar with two or three workouts a week marked by colored heartbeat tiles]]></wp:meta_value>
+    </wp:postmeta>
+  </item>
+</channel>
+</rss>

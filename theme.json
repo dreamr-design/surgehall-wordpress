@@ -1,0 +1,144 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "defaultDuotone": false,
+      "palette": [
+        {
+          "slug": "asphalt",
+          "name": "Asphalt",
+          "color": "#0e0f11"
+        },
+        {
+          "slug": "asphalt-2",
+          "name": "Asphalt 2",
+          "color": "#17191c"
+        },
+        {
+          "slug": "asphalt-3",
+          "name": "Asphalt 3",
+          "color": "#24272c"
+        },
+        {
+          "slug": "line-dark",
+          "name": "Line Dark",
+          "color": "#33373e"
+        },
+        {
+          "slug": "chalk",
+          "name": "Chalk",
+          "color": "#eeede7"
+        },
+        {
+          "slug": "chalk-2",
+          "name": "Chalk 2",
+          "color": "#e2e0d8"
+        },
+        {
+          "slug": "paper",
+          "name": "Paper",
+          "color": "#f8f7f3"
+        },
+        {
+          "slug": "ink",
+          "name": "Ink",
+          "color": "#0e0f11"
+        },
+        {
+          "slug": "ink-2",
+          "name": "Ink 2",
+          "color": "#4a4e55"
+        },
+        {
+          "slug": "line",
+          "name": "Line",
+          "color": "#cfccc1"
+        },
+        {
+          "slug": "steel",
+          "name": "Steel",
+          "color": "#a3a9b2"
+        },
+        {
+          "slug": "white",
+          "name": "White",
+          "color": "#f6f5f1"
+        },
+        {
+          "slug": "heat",
+          "name": "Heat",
+          "color": "#ff3b30"
+        },
+        {
+          "slug": "heat-text",
+          "name": "Heat Text",
+          "color": "#c4161c"
+        },
+        {
+          "slug": "z-1",
+          "name": "Z1",
+          "color": "#7cc4ff"
+        },
+        {
+          "slug": "z-2",
+          "name": "Z2",
+          "color": "#39d6b0"
+        },
+        {
+          "slug": "z-3",
+          "name": "Z3",
+          "color": "#ffc233"
+        },
+        {
+          "slug": "z-4",
+          "name": "Z4",
+          "color": "#ff8a1f"
+        },
+        {
+          "slug": "focus",
+          "name": "Focus",
+          "color": "#1f5fe0"
+        }
+      ]
+    },
+    "spacing": {
+      "blockGap": null
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "Big Shoulders Display",
+          "slug": "big-shoulders-display",
+          "fontFamily": "\"Big Shoulders Display\", \"Arial Narrow\", sans-serif"
+        },
+        {
+          "name": "JetBrains Mono",
+          "slug": "jetbrains-mono",
+          "fontFamily": "\"JetBrains Mono\", ui-monospace, monospace"
+        },
+        {
+          "name": "Schibsted Grotesk",
+          "slug": "schibsted-grotesk",
+          "fontFamily": "\"Schibsted Grotesk\", system-ui, sans-serif"
+        }
+      ]
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}
