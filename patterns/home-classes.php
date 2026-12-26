@@ -11,7 +11,7 @@
         <div class="section-head">
           <p class="kicker">Five formats</p>
           <h2 id="classes-title">Pick a class. <span class="slant">Pick a zone.</span></h2>
-          <p class="lead muted">Each format has a peak zone, shown on the meter. Mix them however you like: most members land on three Ignite or Iron sessions and one Flow a week.</p>
+          <p class="lead muted">Each format has a peak zone, shown on the meter. Mix them however you like: most members land on one hard class, one Iron and one Flow a week.</p>
         </div>
         <div class="classes">
           <article class="class-card z5">

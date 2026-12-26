@@ -37,7 +37,7 @@
         </div>
         <div class="hero-stats">
           <div><strong>28</strong><span>Classes every week</span></div>
-          <div><strong>1,300+</strong><span>Members on the floor</span></div>
+          <div><strong>200+</strong><span>Members on the floor</span></div>
           <div><strong>4.9</strong><span>Average class rating</span></div>
         </div>
       </div>

@@ -11,9 +11,9 @@
 <ul class="wp-block-list"><!-- wp:list-item -->
 <li><strong>2017</strong><span>Doors opened</span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>1,300+</strong><span>Members</span></li>
+<li><strong>200+</strong><span>Members</span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><strong>11</strong><span>Full-time coaches</span></li>
+<li><strong>6</strong><span>Full-time coaches</span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><strong>1.2M</strong><span>Minutes trained last year</span></li>
 <!-- /wp:list-item --></ul>

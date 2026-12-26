@@ -21,7 +21,7 @@
           <a class="btn btn--ink" href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>">See the Athlete plan <span class="arr" aria-hidden="true">&rarr;</span></a>
         </div>
         <figure class="chart">
-          <figcaption><span>Ignite 45, member 0412</span><span>Avg 158 bpm, 6 min in Z5</span></figcaption>
+          <figcaption><span>Ignite 45, member 0118</span><span>Avg 158 bpm, 6 min in Z5</span></figcaption>
           <svg viewBox="0 0 560 260" role="img" aria-labelledby="chart-t chart-d">
             <title id="chart-t">Heart rate across one Ignite class</title>
             <desc id="chart-d">The line warms up through zones 1 and 2, then spikes into zone 5 six times during intervals before cooling back down to zone 1 by minute 45.</desc>

@@ -31,7 +31,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->
-<p>Surgehall has grown into five formats, eleven coaches, and a recovery room upstairs, but the idea has not changed: every class is coded by zone, every coach knows your numbers, and nobody coasts.</p>
+<p>Surgehall has grown into five formats, six coaches, and a recovery room upstairs, but the idea has not changed: every class is coded by zone, every coach knows your numbers, and nobody coasts.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
